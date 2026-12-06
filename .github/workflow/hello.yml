@@ -1,0 +1,23 @@
+
+name: My First GitHub Action
+
+# Kab action run hoga?
+on:
+  push:
+    branches:
+      - main
+
+# Kya kaam karna hai?
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Welcome Message
+        run: echo "Hello GitHub Actions!"
+
+      - name: Show Current Date
+        run: date
+
+      - name: Show Files
+        run: ls
